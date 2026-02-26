@@ -1,0 +1,44 @@
+# ================================
+# CHECK MY DATA — .gitignore
+# ================================
+
+# Variáveis de ambiente (contém senhas)
+.env
+
+# Arquivos de upload temporários
+uploads/*
+!uploads/.htaccess
+!uploads/.gitignore
+
+# macOS
+.DS_Store
+._*
+
+# Editores / IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.settings/
+*.sublime-workspace
+*.sublime-project
+
+# PHP
+/vendor/
+*.phar
+composer.lock
+
+# Logs
+*.log
+error_log
+
+# Setup — remover após uso
+# setup_admin.php
+
+# Cache / Temp
+*.tmp
+*.bak
+*.cache
+Thumbs.db

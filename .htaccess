@@ -1,0 +1,4 @@
+# Bloquear acesso a arquivos sensíveis
+<FilesMatch "^\.env">
+    Require all denied
+</FilesMatch>
