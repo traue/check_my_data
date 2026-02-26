@@ -231,11 +231,6 @@ O sistema inclui modo escuro completo com:
 4. Envie para a branch (`git push origin feature/minha-feature`)
 5. Abra um **Pull Request**
 
----
-
-## 📝 Licença
-
-Este projeto está licenciado sob a [Licença MIT](LICENSE).
 
 ---
 
